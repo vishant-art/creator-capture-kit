@@ -12,6 +12,18 @@ git clone https://github.com/vishant-art/creator-capture-kit ~/.claude/skills/cr
 
 Start a new Claude Code session and the skill loads. To use it in one project only, clone it into that project's `.claude/skills/` folder.
 
+## Needs
+
+Nothing to install. The live product page for each product going to the creator, and the list of claims the creator must not make.
+
+## First run
+
+In Claude Code, say:
+
+"Use creator-capture-kit. One shoot day, one creator, two products: a cleanser that removes makeup and washes the face in one step (main focus) and an SPF 50 serum. Write the shoot brief."
+
+You should get a brief that starts with one line on the size of the job, then the products table, six rules, three looks, six hooks with two takes each, numbered talking points, the demo shot three ways, a numbered product shot list, and delivery with file names like `LOOK1_H3_take2`. The template it follows is `templates/capture-kit.md`.
+
 ## Inside
 
 - `SKILL.md`: the method and the rules, with the reason for each.
